@@ -35,6 +35,7 @@ Undergraduate interns from the <a href='https://psl.eu/formation/cpes-psl-henri-
 <h4>Program Committees</h4>
 
 <ul>
+  <li><a href="https://2028.sigmod.org/org/sigmod-pc/">SIGMOD 2028</a>, Research Track</li>
   <li><a href="https://edbticdt2027.github.io/?contents=call_for_demos.html">EDBT 2027</a>, Demonstration Track</li>
   <li><a href="https://www2027.thewebconf.org/research-track-papers/">WWW 2027</a>, Research Track</li>
   <li><a href="https://vldb.org/2026/">VLDB 2026</a>, Demonstration Track</li>
